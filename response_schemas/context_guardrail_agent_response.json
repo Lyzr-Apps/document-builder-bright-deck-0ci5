@@ -1,0 +1,48 @@
+{
+  "agent_name": "Context & Guardrail Agent",
+  "agent_id": "69945038eba02103fb1d443d",
+  "description": "Enriches the prompt with appropriate system context, role definitions, output format specifications, and safety guardrails; adds constraints that prevent hallucination and off-topic responses",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "context_additions": [
+      {
+        "addition_type": "string",
+        "description": "string",
+        "content_added": "string"
+      }
+    ],
+    "guardrails_added": [
+      {
+        "guardrail_type": "string",
+        "description": "string",
+        "guardrail_text": "string"
+      }
+    ],
+    "optimized_prompt": "string",
+    "context_summary": "string",
+    "guardrail_score_before": "number",
+    "guardrail_score_after": "number"
+  },
+  "example_response": {
+    "context_additions": [
+      {
+        "addition_type": "sample string",
+        "description": "sample string",
+        "content_added": "sample string"
+      }
+    ],
+    "guardrails_added": [
+      {
+        "guardrail_type": "sample string",
+        "description": "sample string",
+        "guardrail_text": "sample string"
+      }
+    ],
+    "optimized_prompt": "sample string",
+    "context_summary": "sample string",
+    "guardrail_score_before": 0,
+    "guardrail_score_after": 0
+  }
+}

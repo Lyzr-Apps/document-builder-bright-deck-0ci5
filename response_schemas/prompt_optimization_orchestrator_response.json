@@ -1,0 +1,72 @@
+{
+  "agent_name": "Prompt Optimization Orchestrator",
+  "agent_id": "6994506ba85bf3e9587efbc8",
+  "description": "Coordinates all sub-agents, distributes the draft prompt to each specialist, aggregates their individual optimizations into a single cohesive production-grade prompt, and generates a dimension-by-dimension improvement summary",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "final_optimized_prompt": "string",
+    "overall_improvement_score": "number",
+    "clarity_analysis": {
+      "issues_found": "number",
+      "improvements": "string",
+      "score_before": "number",
+      "score_after": "number"
+    },
+    "structure_analysis": {
+      "issues_found": "number",
+      "improvements": "string",
+      "tokens_saved": "number",
+      "score_before": "number",
+      "score_after": "number"
+    },
+    "context_guardrails_analysis": {
+      "context_additions": "number",
+      "guardrails_added": "number",
+      "improvements": "string",
+      "score_before": "number",
+      "score_after": "number"
+    },
+    "edge_case_analysis": {
+      "edge_cases_found": "number",
+      "fallbacks_added": "number",
+      "improvements": "string",
+      "score_before": "number",
+      "score_after": "number"
+    },
+    "optimization_summary": "string"
+  },
+  "example_response": {
+    "final_optimized_prompt": "sample string",
+    "overall_improvement_score": 0,
+    "clarity_analysis": {
+      "issues_found": 0,
+      "improvements": "sample string",
+      "score_before": 0,
+      "score_after": 0
+    },
+    "structure_analysis": {
+      "issues_found": 0,
+      "improvements": "sample string",
+      "tokens_saved": 0,
+      "score_before": 0,
+      "score_after": 0
+    },
+    "context_guardrails_analysis": {
+      "context_additions": 0,
+      "guardrails_added": 0,
+      "improvements": "sample string",
+      "score_before": 0,
+      "score_after": 0
+    },
+    "edge_case_analysis": {
+      "edge_cases_found": 0,
+      "fallbacks_added": 0,
+      "improvements": "sample string",
+      "score_before": 0,
+      "score_after": 0
+    },
+    "optimization_summary": "sample string"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "agent_name": "Clarity Analyst Agent",
+  "agent_id": "69945037eba02103fb1d4439",
+  "description": "Analyzes draft prompts for ambiguous language, vague instructions, unclear references, and imprecise wording; rewrites sections for maximum interpretive precision by the target LLM",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "clarity_issues": [
+      {
+        "original_text": "string",
+        "issue_description": "string",
+        "improved_text": "string"
+      }
+    ],
+    "optimized_prompt": "string",
+    "clarity_summary": "string",
+    "clarity_score_before": "number",
+    "clarity_score_after": "number"
+  },
+  "example_response": {
+    "clarity_issues": [
+      {
+        "original_text": "sample string",
+        "issue_description": "sample string",
+        "improved_text": "sample string"
+      }
+    ],
+    "optimized_prompt": "sample string",
+    "clarity_summary": "sample string",
+    "clarity_score_before": 0,
+    "clarity_score_after": 0
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "agent_name": "Edge Case Hardener Agent",
+  "agent_id": "69945038e320724e8da010f5",
+  "description": "Identifies potential failure modes, adversarial inputs, and edge cases the prompt doesn't handle; adds defensive instructions, fallback behaviors, and boundary conditions to make the prompt robust",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "edge_cases_identified": [
+      {
+        "edge_case": "string",
+        "risk_level": "string",
+        "defensive_instruction": "string"
+      }
+    ],
+    "fallback_behaviors": [
+      {
+        "scenario": "string",
+        "fallback_action": "string"
+      }
+    ],
+    "optimized_prompt": "string",
+    "hardening_summary": "string",
+    "robustness_score_before": "number",
+    "robustness_score_after": "number"
+  },
+  "example_response": {
+    "edge_cases_identified": [
+      {
+        "edge_case": "sample string",
+        "risk_level": "sample string",
+        "defensive_instruction": "sample string"
+      }
+    ],
+    "fallback_behaviors": [
+      {
+        "scenario": "sample string",
+        "fallback_action": "sample string"
+      }
+    ],
+    "optimized_prompt": "sample string",
+    "hardening_summary": "sample string",
+    "robustness_score_before": 0,
+    "robustness_score_after": 0
+  }
+}

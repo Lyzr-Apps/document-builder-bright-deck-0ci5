@@ -1,0 +1,36 @@
+{
+  "agent_name": "Structure Optimizer Agent",
+  "agent_id": "69945037eba02103fb1d443b",
+  "description": "Reorganizes prompt architecture \u2014 applies best-practice formatting (numbered steps, XML tags, markdown sections), ensures logical instruction ordering, removes redundancy, and optimizes token efficiency",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "structural_issues": [
+      {
+        "issue_type": "string",
+        "description": "string",
+        "fix_applied": "string"
+      }
+    ],
+    "optimized_prompt": "string",
+    "structure_summary": "string",
+    "tokens_saved": "number",
+    "structure_score_before": "number",
+    "structure_score_after": "number"
+  },
+  "example_response": {
+    "structural_issues": [
+      {
+        "issue_type": "sample string",
+        "description": "sample string",
+        "fix_applied": "sample string"
+      }
+    ],
+    "optimized_prompt": "sample string",
+    "structure_summary": "sample string",
+    "tokens_saved": 0,
+    "structure_score_before": 0,
+    "structure_score_after": 0
+  }
+}

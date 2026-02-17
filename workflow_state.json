@@ -1,0 +1,13 @@
+{
+  "agents": {
+    "Prompt Optimization Orchestrator": "6994506ba85bf3e9587efbc8",
+    "Clarity Analyst Agent": "69945037eba02103fb1d4439",
+    "Structure Optimizer Agent": "69945037eba02103fb1d443b",
+    "Context & Guardrail Agent": "69945038eba02103fb1d443d",
+    "Edge Case Hardener Agent": "69945038e320724e8da010f5"
+  },
+  "rag_ids": {
+    "prompt_optimizer_kb": "69944fb17049059138dd17a7"
+  },
+  "status": "ready"
+}

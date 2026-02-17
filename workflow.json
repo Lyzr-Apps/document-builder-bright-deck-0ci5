@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "User Draft Prompt", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Prompt Optimization Orchestrator", "nodeCategory": "agent"},
+    {"id": "clarity_agent", "type": "Agent", "label": "Clarity Analyst Agent", "nodeCategory": "agent"},
+    {"id": "structure_agent", "type": "Agent", "label": "Structure Optimizer Agent", "nodeCategory": "agent"},
+    {"id": "context_agent", "type": "Agent", "label": "Context & Guardrail Agent", "nodeCategory": "agent"},
+    {"id": "edge_case_agent", "type": "Agent", "label": "Edge Case Hardener Agent", "nodeCategory": "agent"},
+    {"id": "output_node", "type": "Output", "label": "Optimized Prompt", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "clarity_agent"},
+    {"source": "manager_agent", "target": "structure_agent"},
+    {"source": "manager_agent", "target": "context_agent"},
+    {"source": "manager_agent", "target": "edge_case_agent"},
+    {"source": "clarity_agent", "target": "output_node"},
+    {"source": "structure_agent", "target": "output_node"},
+    {"source": "context_agent", "target": "output_node"},
+    {"source": "edge_case_agent", "target": "output_node"}
+  ],
+  "agents": {
+    "Prompt Optimization Orchestrator": {
+      "id": "6994506ba85bf3e9587efbc8",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "OpenAI",
+      "has_knowledge_base": true,
+      "rag_id": "69944fb17049059138dd17a7",
+      "managed_agents": [
+        "69945037eba02103fb1d4439",
+        "69945037eba02103fb1d443b",
+        "69945038eba02103fb1d443d",
+        "69945038e320724e8da010f5"
+      ]
+    },
+    "Clarity Analyst Agent": {
+      "id": "69945037eba02103fb1d4439",
+      "type": "sub-agent",
+      "model": "claude-sonnet-4-5",
+      "provider": "Anthropic"
+    },
+    "Structure Optimizer Agent": {
+      "id": "69945037eba02103fb1d443b",
+      "type": "sub-agent",
+      "model": "gemini-2.5-pro",
+      "provider": "Google"
+    },
+    "Context & Guardrail Agent": {
+      "id": "69945038eba02103fb1d443d",
+      "type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "OpenAI"
+    },
+    "Edge Case Hardener Agent": {
+      "id": "69945038e320724e8da010f5",
+      "type": "sub-agent",
+      "model": "claude-sonnet-4-5",
+      "provider": "Anthropic"
+    }
+  }
+}
